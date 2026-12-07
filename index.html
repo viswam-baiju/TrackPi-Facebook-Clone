@@ -1,0 +1,423 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Facebook Clone</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+
+        <!-- Facebook Logo -->
+        <div class="nav-left">
+            <h1 class="logo">facebook</h1>
+
+            <input type="text" placeholder="Search Facebook">
+        </div>
+
+        <!-- Navigation Links -->
+        <nav class="nav-center">
+            <a href="#">Home</a>
+            <a href="#">Friends</a>
+            <a href="#">Watch</a>
+            <a href="#">Marketplace</a>
+        </nav>
+
+        <!-- Profile Section -->
+        <div class="nav-right">
+            <span>Viswam</span>
+            <button id="themeToggle" type="button">🌙 Dark Mode</button>
+        </div>
+
+    </header>
+
+
+    <!-- Main Homepage Layout -->
+    <main class="main-container">
+
+        <!-- Left Sidebar -->
+        <aside class="left-sidebar">
+
+            <h3>Welcome, Viswam</h3>
+
+            <ul>
+                <li>Friends</li>
+                <li>Groups</li>
+                <li>Marketplace</li>
+                <li>Memories</li>
+                <li>Saved</li>
+            </ul>
+
+        </aside>
+
+
+        <!-- Center Feed -->
+        <section class="feed">
+
+            <!-- Stories Section -->
+            <div class="stories">
+
+                <h3>Stories</h3>
+
+                <div class="story-list">
+
+                    <div class="story">
+                        <div class="story-image">V</div>
+                        <p>Your Story</p>
+                    </div>
+
+                    <div class="story">
+                        <div class="story-image">A</div>
+                        <p>Alex</p>
+                    </div>
+
+                    <div class="story">
+                        <div class="story-image">S</div>
+                        <p>Sarah</p>
+                    </div>
+
+                    <div class="story">
+                        <div class="story-image">D</div>
+                        <p>David</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Create Post Section -->
+            <div class="create-post">
+
+                <!-- Text Post Input -->
+                <div class="post-input">
+
+                    <div class="profile-circle">V</div>
+
+                    <input
+                        type="text"
+                        id="postInput"
+                        placeholder="What's on your mind, Viswam?"
+                    >
+
+                </div>
+
+
+                <!-- Selected Media Preview -->
+                <div id="mediaPreview" class="media-preview"></div>
+
+
+                <!-- Feeling / Activity Selection -->
+                <div class="feeling-selection">
+
+                    <select id="feelingSelect">
+
+                        <option value="">Choose Feeling / Activity</option>
+
+                        <option value="😊 Feeling happy">
+                            😊 Feeling happy
+                        </option>
+
+                        <option value="😍 Feeling loved">
+                            😍 Feeling loved
+                        </option>
+
+                        <option value="😎 Feeling cool">
+                            😎 Feeling cool
+                        </option>
+
+                        <option value="🥳 Celebrating">
+                            🥳 Celebrating
+                        </option>
+
+                        <option value="😢 Feeling sad">
+                            😢 Feeling sad
+                        </option>
+
+                        <option value="💪 Working out">
+                            💪 Working out
+                        </option>
+
+                        <option value="✈️ Travelling">
+                            ✈️ Travelling
+                        </option>
+
+                        <option value="🍕 Eating">
+                            🍕 Eating
+                        </option>
+
+                        <option value="🎉 Celebrating an achievement">
+                            🎉 Celebrating an achievement
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Publish Post Button -->
+                <button type="button" id="publishPostBtn">
+                    Post
+                </button>
+
+
+                <hr>
+
+
+                <!-- Post Options -->
+                <div class="post-options">
+
+                    <button type="button" id="photoVideoBtn">
+                        📷 Photo / Video
+                    </button>
+
+                    <button type="button" id="feelingActivityBtn">
+                        😊 Feeling / Activity
+                    </button>
+
+                </div>
+
+
+                <!-- Hidden File Input -->
+                <input
+                    type="file"
+                    id="mediaInput"
+                    accept="image/*,video/*"
+                    hidden
+                >
+
+            </div>
+
+
+            <!-- News Feed Section -->
+            <div class="posts">
+
+
+                <!-- Post 1 -->
+                <article class="post-card">
+
+                    <div class="post-header">
+
+                        <div class="profile-circle">A</div>
+
+                        <div>
+                            <h4>VahinLal LP</h4>
+                            <small>2 hours ago</small>
+                        </div>
+
+                    </div>
+
+                    <p class="post-content">
+                        What a moment! What an ocassion for Virat to create history- 50th ODI 100, and in a World Cup Semi-final with his batting hero Sachin watching from the stands. Absolute champion #InsvsNZ
+                    </p>
+
+                    <div class="post-image first-post-image">
+
+                        <img
+                            src="https://wallpaperaccess.com/full/16466654.jpg"
+                            alt="Cricket moment"
+                        >
+
+                    </div>
+
+                    <div class="post-actions">
+
+                        <button class="like-btn">👍 Like</button>
+                        <button class="comment-btn">💬 Comment</button>
+                        <button class="share-btn">↗ Share</button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Post 2 -->
+                <article class="post-card">
+
+                    <div class="post-header">
+
+                        <div class="profile-circle">S</div>
+
+                        <div>
+                            <h4>Ujjwal A</h4>
+                            <small>4 hours ago</small>
+                        </div>
+
+                    </div>
+
+                    <p class="post-content">
+                        Just completed my new project! Feeling happy. 🎉
+                    </p>
+
+                    <div class="post-image image-two">
+
+                        <img
+                            src="https://www.codingem.com/wp-content/uploads/2022/07/pankaj-patel-_SgRNwAVNKw-unsplash-scaled.jpg"
+                            alt="Project workspace"
+                        >
+
+                    </div>
+
+                    <div class="post-actions">
+
+                        <button class="like-btn">👍 Like</button>
+                        <button class="comment-btn">💬 Comment</button>
+                        <button class="share-btn">↗ Share</button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Post 3 -->
+                <article class="post-card">
+
+                    <div class="post-header">
+
+                        <div class="profile-circle">D</div>
+
+                        <div>
+                            <h4>Harisankar R</h4>
+                            <small>Yesterday</small>
+                        </div>
+
+                    </div>
+
+                    <p class="post-content">
+                        'I've given everything I had; I have nothing left to give'
+                    </p>
+
+                    <div class="post-image image-three">
+
+                        <img
+                            src="https://e3.365dm.com/26/06/2048x1152/skynews-messi-world-cup_7275433.jpg?20260617034251"
+                            alt="Football moment"
+                        >
+
+                    </div>
+
+                    <div class="post-actions">
+
+                        <button class="like-btn">👍 Like</button>
+                        <button class="comment-btn">💬 Comment</button>
+                        <button class="share-btn">↗ Share</button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Post 4 -->
+                <article class="post-card">
+
+                    <div class="post-header">
+
+                        <div class="profile-circle">E</div>
+
+                        <div>
+                            <h4>Dhanush N</h4>
+                            <small>Yesterday</small>
+                        </div>
+
+                    </div>
+
+                    <p class="post-content">
+                        “Your love makes me strong, your hate makes me unstoppable.” — Cristiano Ronaldo
+                    </p>
+
+                    <div class="post-image image-four">
+
+                        <img
+                            src="https://getwallpapers.com/wallpaper/full/e/f/2/702974-download-free-cristiano-ronaldo-hd-wallpaper-2982x1657.jpg"
+                            alt="Cristiano Ronaldo"
+                        >
+
+                    </div>
+
+                    <div class="post-actions">
+
+                        <button class="like-btn">👍 Like</button>
+                        <button class="comment-btn">💬 Comment</button>
+                        <button class="share-btn">↗ Share</button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Post 5 -->
+                <article class="post-card">
+
+                    <div class="post-header">
+
+                        <div class="profile-circle">M</div>
+
+                        <div>
+                            <h4>Adhil Muhammad</h4>
+                            <small>2 days ago</small>
+                        </div>
+
+                    </div>
+
+                    <p class="post-content">
+                        "I chose my own path because that was the only way."
+                    </p>
+
+                    <div class="post-image image-five">
+
+                        <img
+                            src="https://wallpaperaccess.com/full/2118616.jpg"
+                            alt="Post image"
+                        >
+
+                    </div>
+
+                    <div class="post-actions">
+
+                        <button class="like-btn">👍 Like</button>
+                        <button class="comment-btn">💬 Comment</button>
+                        <button class="share-btn">↗ Share</button>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- Right Sidebar -->
+        <aside class="right-sidebar">
+
+            <h3>Contacts</h3>
+
+            <ul>
+                <li>VahinLal LP</li>
+                <li>Ujjwal A</li>
+                <li>Harisankar R</li>
+                <li>Dhanush N</li>
+                <li>Aadhil Muhammad</li>
+            </ul>
+
+        </aside>
+
+    </main>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
